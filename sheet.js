@@ -53,9 +53,10 @@ async function loadSheet() {
     rows.slice(1).forEach((r, n) => {
       const title = (r[iT] || "").trim(), date = toISO(r[iD], r[iTm]);
       if (!title || !date) return;
-      let cat = (r[iC] || "More").trim() || "More", emoji = "✨";
+      let cat = (r[iC] || "Others").trim() || "Others", emoji = "✨";
       const em = cat.match(/^(\p{Extended_Pictographic}\uFE0F?)\s*(.*)$/u);
-      if (em) { emoji = em[1]; cat = em[2] || "More"; }
+      if (em) { emoji = em[1]; cat = em[2] || "Others"; }
+      if (/^others?$/i.test(cat)) cat = "Others";   // blank, "Other" or "Others" all go to the Others section
       let c = CATEGORIES.find(x => x.id === slug(cat) || x.name.toLowerCase() === cat.toLowerCase());
       if (!c) {
         let h = 0; for (const ch of cat) h = (h * 31 + ch.charCodeAt(0)) % 360;
