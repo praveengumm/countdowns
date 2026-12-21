@@ -1,6 +1,6 @@
 // All events now come ONLY from your Google Sheet. Nothing is hard-coded here.
 // 👉 Paste your Google Sheet "published CSV" link between the quotes below, then commit.
-const SHEET_CSV_URL = "";
+const SHEET_CSV_URL = "https://docs.google.com/spreadsheets/d/e/2PACX-1vQZ7b-uYGAZ3jl64YuQgE3EI1Zdzer8EOZq8hN80jcErgJyfyVrOurQYyTRnUpmxsA0aSMeMLU40XkE/pub?output=csv";
 
 // Kept for compatibility (sheet.js reads it). Built-in events are removed, so this does nothing now.
 const USE_ONLY_SHEET = true;
