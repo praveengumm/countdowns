@@ -4,7 +4,7 @@
 
 // 📋 Paste your Google Sheet "published CSV" link between the quotes (see README, Step A).
 // Leave empty to use only the events listed below.
-const SHEET_CSV_URL = "";
+const SHEET_CSV_URL = "https://docs.google.com/spreadsheets/d/e/2PACX-1vQZ7b-uYGAZ3jl64YuQgE3EI1Zdzer8EOZq8hN80jcErgJyfyVrOurQYyTRnUpmxsA0aSMeMLU40XkE/pubhtml";
 // Once your sheet has all your events, set this to true to hide the built-in ones below.
 const USE_ONLY_SHEET = false;
 
